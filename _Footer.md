@@ -32,3 +32,7 @@
 4. [Conclusiones](https://github.com/julian56901/Workshop-5/wiki/4.-Conclusiones)
    - [Generales](https://github.com/julian56901/Workshop-5/wiki/4.-Conclusiones#generales)
    - [Específicas](https://github.com/julian56901/Workshop-5/wiki/4.-Conclusiones#espec%C3%ADficas)
+
+5. [Aportes](https://github.com/julian56901/Workshop-5/wiki/5.-Aportes)
+
+6. [Acta de reunion](https://github.com/julian56901/Workshop-5/wiki/6.-Acta-de-reunion)
